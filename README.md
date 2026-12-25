@@ -29,7 +29,9 @@ Ma’lumotlar `/var/lib/xurshidatextile` da: baza, rasmlar va oxirgi 14 ta zaxir
 
 ## Panel (`/admin`)
 
-So‘rovlar, mahsulotlar, bo‘limlar, to‘rt tildagi barcha matnlar, aloqa, korxona raqamlari, sertifikat, bosh sahifa rasmi va parol. «Namuna» belgili mahsulotlar saytda ogohlantirish bilan chiqadi va qidiruv tizimlariga berilmaydi.
+So‘rovlar, tijorat taklifi, mahsulotlar, bo‘limlar, to‘rt tildagi barcha matnlar, aloqa, korxona raqamlari, sertifikat, bosh sahifa rasmi va parol. «Namuna» belgili mahsulotlar saytda ogohlantirish bilan chiqadi va qidiruv tizimlariga berilmaydi.
+
+**Tijorat taklifi:** mahsulotlar belgilanadi, eksport shakli inglizcha va ruscha o‘zi to‘ladi, PDF yoki Word qilib olinadi. Nav, umumiy hajm va HS kodi mahsulot kartochkasidan olinadi. Imzo va muhr uchun joy ochiq qoladi.
 
 ## Kompyuterda ishga tushirish
 
@@ -49,4 +51,4 @@ npm run css                # ko‘rinish o‘zgarganda public/app.css ni qayta y
 | `src/i18n.js` | Asl matnlar (paneldagi o‘zgarish ustun turadi) |
 | `content/` | Birinchi ishga tushishdagi boshlang‘ich ma’lumot |
 
-Shriftlar: Onest va Unbounded, SIL Open Font License 1.1. Ikonkalar: Tabler Icons, MIT.
+Shriftlar: Onest, Unbounded va (hujjatlarda) Liberation Serif, SIL Open Font License 1.1. Ikonkalar: Tabler Icons, MIT.
