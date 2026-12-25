@@ -111,7 +111,13 @@ server {
     }
 }
 U
-  nginx -t || { mv "$CONF_N" "/root/$NAME.nginx.xato"; die "nginx sozlamasi o'tmadi. Yangi fayl olib tashlandi, mavjud saytlarga ta'sir yo'q"; }
+  # Ba'zi serverlarda uzun domen nomi nginx jadvaliga sig'maydi: joyini kerakligicha kattalashtiramiz
+  for B in 64 128 256; do
+    nginx -t 2>&1 | grep -q 'increase server_names_hash_bucket_size' || break
+    grep -rqsE '^[[:space:]]*server_names_hash_bucket_size' /etc/nginx/nginx.conf /etc/nginx/conf.d /etc/nginx/sites-enabled --exclude="$NAME.conf" && break
+    sed -i '/^server_names_hash_bucket_size/d' "$CONF_N"; sed -i "1i server_names_hash_bucket_size $B;" "$CONF_N"
+  done
+  nginx -t || { mv "$CONF_N" "/root/$NAME.nginx.xato"; die "nginx sozlamasi o'tmadi (sababi yuqoridagi [emerg] qatorda). Yangi fayl olib tashlandi, mavjud saytlarga ta'sir yo'q"; }
   systemctl reload nginx
 elif [[ $WEB == apache ]] && ! grep -qsF "ServerName $DOMAIN" "$CONF_A"; then
   a2enmod -q proxy proxy_http headers
