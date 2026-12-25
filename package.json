@@ -1,0 +1,7 @@
+{
+  "name": "xurshidatextile",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "build": "node build.js", "dev": "node build.js && npx --yes serve@14 dist" }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "rib",
+  "visible": true,
+  "sample": true,
+  "order": 110,
+  "category": "fabric",
+  "drawing": "roll",
+  "name": {
+    "en": "Rib knit",
+    "ru": "Рибана",
+    "tr": "Ribana kumaş",
+    "uz": "Ribana mato"
+  },
+  "description": {
+    "en": "",
+    "ru": "",
+    "tr": "",
+    "uz": ""
+  },
+  "photos": [],
+  "composition": [
+    {
+      "fibre": "cotton",
+      "percent": 95
+    },
+    {
+      "fibre": "elastane",
+      "percent": 5
+    }
+  ],
+  "gsm": 220,
+  "yarnCount": "",
+  "sizes": [],
+  "colours": [
+    {
+      "name": "White",
+      "hex": "#f6f6f3"
+    },
+    {
+      "name": "Black",
+      "hex": "#23252d"
+    },
+    {
+      "name": "Red",
+      "hex": "#cf2f3d"
+    }
+  ],
+  "hs": "6004",
+  "unit": "kg",
+  "minOrder": null,
+  "priceUsd": null,
+  "priceUzs": null
+}

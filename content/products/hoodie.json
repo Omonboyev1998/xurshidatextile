@@ -1,0 +1,63 @@
+{
+  "id": "hoodie",
+  "visible": true,
+  "sample": true,
+  "order": 30,
+  "category": "adults",
+  "drawing": "hoodie",
+  "name": {
+    "en": "Hoodie",
+    "ru": "Худи",
+    "tr": "Kapüşonlu sweatshirt",
+    "uz": "Xudi"
+  },
+  "description": {
+    "en": "",
+    "ru": "",
+    "tr": "",
+    "uz": ""
+  },
+  "photos": [],
+  "composition": [
+    {
+      "fibre": "cotton",
+      "percent": 80
+    },
+    {
+      "fibre": "polyester",
+      "percent": 20
+    }
+  ],
+  "gsm": 320,
+  "yarnCount": "",
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "colours": [
+    {
+      "name": "Cobalt",
+      "hex": "#2f55cf"
+    },
+    {
+      "name": "Black",
+      "hex": "#23252d"
+    },
+    {
+      "name": "Grey melange",
+      "hex": "#b4b7bf"
+    },
+    {
+      "name": "Burgundy",
+      "hex": "#7d2b45"
+    }
+  ],
+  "hs": "6110",
+  "unit": "pc",
+  "minOrder": null,
+  "priceUsd": null,
+  "priceUzs": null
+}

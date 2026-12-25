@@ -1,0 +1,59 @@
+{
+  "id": "t-shirt",
+  "visible": true,
+  "sample": true,
+  "order": 10,
+  "category": "adults",
+  "drawing": "tee",
+  "name": {
+    "en": "T-shirt",
+    "ru": "Футболка",
+    "tr": "Tişört",
+    "uz": "Futbolka"
+  },
+  "description": {
+    "en": "",
+    "ru": "",
+    "tr": "",
+    "uz": ""
+  },
+  "photos": [],
+  "composition": [
+    {
+      "fibre": "cotton",
+      "percent": 100
+    }
+  ],
+  "gsm": 180,
+  "yarnCount": "",
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "colours": [
+    {
+      "name": "White",
+      "hex": "#f6f6f3"
+    },
+    {
+      "name": "Black",
+      "hex": "#23252d"
+    },
+    {
+      "name": "Navy",
+      "hex": "#26345f"
+    },
+    {
+      "name": "Red",
+      "hex": "#cf2f3d"
+    }
+  ],
+  "hs": "6109",
+  "unit": "pc",
+  "minOrder": null,
+  "priceUsd": null,
+  "priceUzs": null
+}

@@ -1,0 +1,53 @@
+{
+  "id": "single-jersey",
+  "visible": true,
+  "sample": true,
+  "order": 90,
+  "category": "fabric",
+  "drawing": "roll",
+  "name": {
+    "en": "Single jersey",
+    "ru": "Кулирная гладь (супрем)",
+    "tr": "Süprem kumaş",
+    "uz": "Suprem mato"
+  },
+  "description": {
+    "en": "",
+    "ru": "",
+    "tr": "",
+    "uz": ""
+  },
+  "photos": [],
+  "composition": [
+    {
+      "fibre": "cotton",
+      "percent": 100
+    }
+  ],
+  "gsm": 160,
+  "yarnCount": "",
+  "sizes": [],
+  "colours": [
+    {
+      "name": "White",
+      "hex": "#f6f6f3"
+    },
+    {
+      "name": "Black",
+      "hex": "#23252d"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#2f55cf"
+    },
+    {
+      "name": "Rose",
+      "hex": "#e79aae"
+    }
+  ],
+  "hs": "6006",
+  "unit": "kg",
+  "minOrder": null,
+  "priceUsd": null,
+  "priceUzs": null
+}

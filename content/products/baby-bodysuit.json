@@ -1,0 +1,55 @@
+{
+  "id": "baby-bodysuit",
+  "visible": true,
+  "sample": true,
+  "order": 80,
+  "category": "kids",
+  "drawing": "body",
+  "name": {
+    "en": "Baby bodysuit",
+    "ru": "Боди для малышей",
+    "tr": "Bebek body",
+    "uz": "Chaqaloqlar bodisi"
+  },
+  "description": {
+    "en": "",
+    "ru": "",
+    "tr": "",
+    "uz": ""
+  },
+  "photos": [],
+  "composition": [
+    {
+      "fibre": "cotton",
+      "percent": 100
+    }
+  ],
+  "gsm": 170,
+  "yarnCount": "",
+  "sizes": [
+    "62",
+    "68",
+    "74",
+    "80",
+    "86"
+  ],
+  "colours": [
+    {
+      "name": "White",
+      "hex": "#f6f6f3"
+    },
+    {
+      "name": "Ecru",
+      "hex": "#efe6d4"
+    },
+    {
+      "name": "Rose",
+      "hex": "#e79aae"
+    }
+  ],
+  "hs": "6111",
+  "unit": "pc",
+  "minOrder": null,
+  "priceUsd": null,
+  "priceUzs": null
+}

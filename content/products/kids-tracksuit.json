@@ -1,0 +1,60 @@
+{
+  "id": "kids-tracksuit",
+  "visible": true,
+  "sample": true,
+  "order": 70,
+  "category": "kids",
+  "drawing": "set",
+  "name": {
+    "en": "Children’s hoodie and joggers set",
+    "ru": "Детский костюм: худи и брюки",
+    "tr": "Çocuk eşofman takımı",
+    "uz": "Bolalar kostyumi: xudi va shim"
+  },
+  "description": {
+    "en": "",
+    "ru": "",
+    "tr": "",
+    "uz": ""
+  },
+  "photos": [],
+  "composition": [
+    {
+      "fibre": "cotton",
+      "percent": 80
+    },
+    {
+      "fibre": "polyester",
+      "percent": 20
+    }
+  ],
+  "gsm": 280,
+  "yarnCount": "",
+  "sizes": [
+    "92",
+    "98",
+    "104",
+    "110",
+    "116",
+    "122"
+  ],
+  "colours": [
+    {
+      "name": "Sky",
+      "hex": "#6fb1d6"
+    },
+    {
+      "name": "Rose",
+      "hex": "#e79aae"
+    },
+    {
+      "name": "Navy",
+      "hex": "#26345f"
+    }
+  ],
+  "hs": "",
+  "unit": "pc",
+  "minOrder": null,
+  "priceUsd": null,
+  "priceUzs": null
+}

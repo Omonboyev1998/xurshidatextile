@@ -1,0 +1,56 @@
+{
+  "id": "kids-t-shirt",
+  "visible": true,
+  "sample": true,
+  "order": 60,
+  "category": "kids",
+  "drawing": "tee",
+  "name": {
+    "en": "Children’s T-shirt",
+    "ru": "Детская футболка",
+    "tr": "Çocuk tişörtü",
+    "uz": "Bolalar futbolkasi"
+  },
+  "description": {
+    "en": "",
+    "ru": "",
+    "tr": "",
+    "uz": ""
+  },
+  "photos": [],
+  "composition": [
+    {
+      "fibre": "cotton",
+      "percent": 100
+    }
+  ],
+  "gsm": 160,
+  "yarnCount": "",
+  "sizes": [
+    "92",
+    "98",
+    "104",
+    "110",
+    "116",
+    "122"
+  ],
+  "colours": [
+    {
+      "name": "Sky",
+      "hex": "#6fb1d6"
+    },
+    {
+      "name": "Mustard",
+      "hex": "#e0a92e"
+    },
+    {
+      "name": "White",
+      "hex": "#f6f6f3"
+    }
+  ],
+  "hs": "6109",
+  "unit": "pc",
+  "minOrder": null,
+  "priceUsd": null,
+  "priceUzs": null
+}

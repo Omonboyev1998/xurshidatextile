@@ -1,0 +1,41 @@
+{
+  "id": "cotton-yarn",
+  "visible": true,
+  "sample": true,
+  "order": 120,
+  "category": "yarn",
+  "drawing": "cone",
+  "name": {
+    "en": "Cotton yarn",
+    "ru": "Хлопковая пряжа",
+    "tr": "Pamuk ipliği",
+    "uz": "Paxta ip-kalava"
+  },
+  "description": {
+    "en": "",
+    "ru": "",
+    "tr": "",
+    "uz": ""
+  },
+  "photos": [],
+  "composition": [
+    {
+      "fibre": "cotton",
+      "percent": 100
+    }
+  ],
+  "gsm": null,
+  "yarnCount": "Ne 30/1",
+  "sizes": [],
+  "colours": [
+    {
+      "name": "Ecru",
+      "hex": "#efe6d4"
+    }
+  ],
+  "hs": "5205",
+  "unit": "kg",
+  "minOrder": null,
+  "priceUsd": null,
+  "priceUzs": null
+}

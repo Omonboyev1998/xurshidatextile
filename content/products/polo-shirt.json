@@ -1,0 +1,55 @@
+{
+  "id": "polo-shirt",
+  "visible": true,
+  "sample": true,
+  "order": 20,
+  "category": "adults",
+  "drawing": "polo",
+  "name": {
+    "en": "Polo shirt",
+    "ru": "Рубашка поло",
+    "tr": "Polo tişört",
+    "uz": "Polo"
+  },
+  "description": {
+    "en": "",
+    "ru": "",
+    "tr": "",
+    "uz": ""
+  },
+  "photos": [],
+  "composition": [
+    {
+      "fibre": "cotton",
+      "percent": 100
+    }
+  ],
+  "gsm": 220,
+  "yarnCount": "",
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "colours": [
+    {
+      "name": "White",
+      "hex": "#f6f6f3"
+    },
+    {
+      "name": "Navy",
+      "hex": "#26345f"
+    },
+    {
+      "name": "Bottle green",
+      "hex": "#1f6a5a"
+    }
+  ],
+  "hs": "6105",
+  "unit": "pc",
+  "minOrder": null,
+  "priceUsd": null,
+  "priceUzs": null
+}

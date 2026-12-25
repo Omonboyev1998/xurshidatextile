@@ -1,0 +1,59 @@
+{
+  "id": "joggers",
+  "visible": true,
+  "sample": true,
+  "order": 50,
+  "category": "adults",
+  "drawing": "jogger",
+  "name": {
+    "en": "Joggers",
+    "ru": "Джоггеры",
+    "tr": "Jogger eşofman altı",
+    "uz": "Joger shim"
+  },
+  "description": {
+    "en": "",
+    "ru": "",
+    "tr": "",
+    "uz": ""
+  },
+  "photos": [],
+  "composition": [
+    {
+      "fibre": "cotton",
+      "percent": 80
+    },
+    {
+      "fibre": "polyester",
+      "percent": 20
+    }
+  ],
+  "gsm": 280,
+  "yarnCount": "",
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "colours": [
+    {
+      "name": "Grey melange",
+      "hex": "#b4b7bf"
+    },
+    {
+      "name": "Black",
+      "hex": "#23252d"
+    },
+    {
+      "name": "Navy",
+      "hex": "#26345f"
+    }
+  ],
+  "hs": "6103 / 6104",
+  "unit": "pc",
+  "minOrder": null,
+  "priceUsd": null,
+  "priceUzs": null
+}

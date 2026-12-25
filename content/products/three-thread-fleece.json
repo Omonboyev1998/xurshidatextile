@@ -1,0 +1,53 @@
+{
+  "id": "three-thread-fleece",
+  "visible": true,
+  "sample": true,
+  "order": 100,
+  "category": "fabric",
+  "drawing": "roll",
+  "name": {
+    "en": "Three-thread fleece",
+    "ru": "Футер трёхнитка",
+    "tr": "Üç iplik kumaş",
+    "uz": "Uch ipli futer mato"
+  },
+  "description": {
+    "en": "",
+    "ru": "",
+    "tr": "",
+    "uz": ""
+  },
+  "photos": [],
+  "composition": [
+    {
+      "fibre": "cotton",
+      "percent": 80
+    },
+    {
+      "fibre": "polyester",
+      "percent": 20
+    }
+  ],
+  "gsm": 320,
+  "yarnCount": "",
+  "sizes": [],
+  "colours": [
+    {
+      "name": "Grey melange",
+      "hex": "#b4b7bf"
+    },
+    {
+      "name": "Bottle green",
+      "hex": "#1f6a5a"
+    },
+    {
+      "name": "Navy",
+      "hex": "#26345f"
+    }
+  ],
+  "hs": "",
+  "unit": "kg",
+  "minOrder": null,
+  "priceUsd": null,
+  "priceUzs": null
+}

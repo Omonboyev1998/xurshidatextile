@@ -1,0 +1,28 @@
+{
+  "phone": "+998 91 606 68 65",
+  "telegram": "",
+  "whatsapp": "",
+  "email": "",
+  "instagram": "",
+  "formEndpoint": "",
+  "address": {
+    "en": "Sharq Yulduzi MFY, Andijan district, Andijan region, Uzbekistan",
+    "ru": "Узбекистан, Андижанская область, Андижанский район, МСГ «Шарк Юлдузи»",
+    "tr": "Sharq Yulduzi MFY, Andican ilçesi, Andican ili, Özbekistan",
+    "uz": "O‘zbekiston, Andijon viloyati, Andijon tumani, Sharq Yulduzi MFY"
+  },
+  "facts": {
+    "founded": null,
+    "employees": null,
+    "capacity": null,
+    "moq": null,
+    "leadDays": "",
+    "sampleDays": "",
+    "markets": []
+  },
+  "certificate": {
+    "number": "",
+    "institute": "",
+    "validUntil": ""
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "sweatshirt",
+  "visible": true,
+  "sample": true,
+  "order": 40,
+  "category": "adults",
+  "drawing": "sweat",
+  "name": {
+    "en": "Sweatshirt",
+    "ru": "Свитшот",
+    "tr": "Sweatshirt",
+    "uz": "Svitshot"
+  },
+  "description": {
+    "en": "",
+    "ru": "",
+    "tr": "",
+    "uz": ""
+  },
+  "photos": [],
+  "composition": [
+    {
+      "fibre": "cotton",
+      "percent": 80
+    },
+    {
+      "fibre": "polyester",
+      "percent": 20
+    }
+  ],
+  "gsm": 280,
+  "yarnCount": "",
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "colours": [
+    {
+      "name": "Grey melange",
+      "hex": "#b4b7bf"
+    },
+    {
+      "name": "Navy",
+      "hex": "#26345f"
+    },
+    {
+      "name": "Burgundy",
+      "hex": "#7d2b45"
+    }
+  ],
+  "hs": "6110",
+  "unit": "pc",
+  "minOrder": null,
+  "priceUsd": null,
+  "priceUzs": null
+}
