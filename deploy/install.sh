@@ -113,7 +113,7 @@ server {
 U
   # Ba'zi serverlarda uzun domen nomi nginx jadvaliga sig'maydi: joyini kerakligicha kattalashtiramiz
   for B in 64 128 256; do
-    nginx -t 2>&1 | grep -q 'increase server_names_hash_bucket_size' || break
+    OUT=$(nginx -t 2>&1 || true); [[ $OUT == *'increase server_names_hash_bucket_size'* ]] || break
     grep -rqsE '^[[:space:]]*server_names_hash_bucket_size' /etc/nginx/nginx.conf /etc/nginx/conf.d /etc/nginx/sites-enabled --exclude="$NAME.conf" && break
     sed -i '/^server_names_hash_bucket_size/d' "$CONF_N"; sed -i "1i server_names_hash_bucket_size $B;" "$CONF_N"
   done
