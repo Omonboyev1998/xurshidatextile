@@ -4,7 +4,6 @@
   "whatsapp": "",
   "email": "",
   "instagram": "",
-  "formEndpoint": "",
   "address": {
     "en": "Sharq Yulduzi MFY, Andijan district, Andijan region, Uzbekistan",
     "ru": "Узбекистан, Андижанская область, Андижанский район, МСГ «Шарк Юлдузи»",
@@ -24,5 +23,6 @@
     "number": "",
     "institute": "",
     "validUntil": ""
-  }
+  },
+  "heroImage": ""
 }

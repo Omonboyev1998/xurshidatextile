@@ -1,0 +1,74 @@
+[
+  {
+    "id": "adults",
+    "visible": true,
+    "drawing": "hoodie",
+    "photo": "",
+    "name": {
+      "en": "Adult knitwear",
+      "ru": "Трикотаж для взрослых",
+      "tr": "Yetişkin örme giyim",
+      "uz": "Kattalar trikotaji"
+    }
+  },
+  {
+    "id": "kids",
+    "visible": true,
+    "drawing": "body",
+    "photo": "",
+    "name": {
+      "en": "Children’s wear",
+      "ru": "Детская одежда",
+      "tr": "Çocuk giyimi",
+      "uz": "Bolalar kiyimi"
+    }
+  },
+  {
+    "id": "underwear",
+    "visible": false,
+    "drawing": "jogger",
+    "photo": "",
+    "name": {
+      "en": "Underwear and pyjamas",
+      "ru": "Бельё и пижамы",
+      "tr": "İç giyim ve pijama",
+      "uz": "Ichki kiyim va pijama"
+    }
+  },
+  {
+    "id": "fabric",
+    "visible": true,
+    "drawing": "roll",
+    "photo": "",
+    "name": {
+      "en": "Knitted fabric",
+      "ru": "Трикотажное полотно",
+      "tr": "Örme kumaş",
+      "uz": "Trikotaj mato"
+    }
+  },
+  {
+    "id": "yarn",
+    "visible": true,
+    "drawing": "cone",
+    "photo": "",
+    "name": {
+      "en": "Yarn",
+      "ru": "Пряжа",
+      "tr": "İplik",
+      "uz": "Ip-kalava"
+    }
+  },
+  {
+    "id": "other",
+    "visible": false,
+    "drawing": "tee",
+    "photo": "",
+    "name": {
+      "en": "Other products",
+      "ru": "Другая продукция",
+      "tr": "Diğer ürünler",
+      "uz": "Boshqa mahsulotlar"
+    }
+  }
+]

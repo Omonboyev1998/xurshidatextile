@@ -1,33 +1,52 @@
 # Xurshida textile sayti
 
-Ingliz, rus, turk va o‘zbek tillaridagi katalog va narx so‘rovi sayti. Server va baza kerak emas: `content/` papkasidagi ma’lumotdan tayyor sahifalar yig‘iladi.
+To‘rt tilli (ingliz, rus, turk, o‘zbek) mahsulot katalogi, narx so‘rovi va boshqaruv paneli. Ko‘rinishi [FlyonUI](https://flyonui.com/) (MIT) va Tailwind CSS, serveri Node.js, bazasi SQLite.
 
-## Birinchi marta ishga tushirish
+## VPS’ga o‘rnatish (Ubuntu yoki Debian)
 
-1. GitHub’da **Settings → Pages → Source: GitHub Actions** ni tanlang. Bepul tarifda Pages faqat ochiq (public) repozitoriyda ishlaydi.
-2. **Actions → Saytni joylash → Run workflow** ni bosing. Sayt `https://omonboyev1998.github.io/xurshidatextile/` manzilida ochiladi.
-3. O‘z domeningiz bo‘lsa, uni **Settings → Pages → Custom domain** ga yozing va workflow’ni qayta ishga tushiring.
+1. Domeningiz DNS sozlamasida subdomen uchun **A** yozuv qo‘shing: masalan, `textile` → VPS IP manzili.
+2. VPS’ga SSH orqali kirib, yozing (subdomenni o‘zingiznikiga almashtiring):
 
-## Boshqaruv paneli
+```bash
+curl -fsSLO https://raw.githubusercontent.com/Omonboyev1998/xurshidatextile/main/deploy/install.sh
+sudo bash install.sh textile.sizning-domeningiz.uz
+```
 
-Manzil: `/admin/`. Kirish uchun GitHub’da **Settings → Developer settings → Fine-grained tokens** bo‘limida token yarating: faqat shu repozitoriy, **Contents: Read and write**. Panelda **Sign In Using Access Token** ni tanlab, tokenni kiriting. Tokenni hech kimga bermang va repozitoriyga yozmang.
+Skript mavjud nginx yoki Apache’ga yangi sayt faylini qo‘shadi, HTTPS oladi va admin login-parolini so‘raydi. Boshqa saytlar sozlamasiga va tizimdagi Node.js’ga tegmaydi.
 
-Panelda saqlangan har bir o‘zgarish repozitoriyga yoziladi va sayt bir necha daqiqada yangilanadi.
+## Kundalik buyruqlar
 
-- **Mahsulotlar:** nom, rasm, tarkib, zichlik, o‘lcham, rang, narx. Namunani o‘zingiznikiga almashtirgach, “Bu namuna” belgisini o‘chiring. Namuna sahifalari qidiruv tizimlariga berilmaydi.
-- **Korxona:** aloqa, quvvat, eng kam buyurtma, muddat, eksport davlatlari. Bo‘sh maydon saytda ko‘rinmaydi.
-- **Sertifikat:** OEKO-TEX bo‘limi raqam va institut kiritilgandagina chiqadi, muddati o‘tgach keyingi yig‘ishda yo‘qoladi.
+| Buyruq | Vazifasi |
+| --- | --- |
+| `sudo xurshida admin <login>` | Administrator qo‘shish yoki unutilgan parolni almashtirish |
+| `sudo xurshida update` | Zaxira nusxa olib, GitHub’dagi yangi kodni o‘rnatish |
+| `sudo xurshida backup` | Hozir zaxira nusxa olish (har kuni 03:20 da o‘zi ham olinadi) |
+| `sudo xurshida logs` | Xatolar jurnali |
 
-## Kod
+Ma’lumotlar `/var/lib/xurshidatextile` da: baza, rasmlar va oxirgi 14 ta zaxira. Zaxirani vaqti-vaqti bilan boshqa joyga ham ko‘chiring, server buzilsa, ichidagi nusxa ham yo‘qoladi.
+
+**Telegram xabari:** @BotFather’da bot yarating, tokeni va chat ID’ni `/etc/xurshidatextile.env` ga yozib, `sudo xurshida restart` qiling.
+
+## Panel (`/admin`)
+
+So‘rovlar, mahsulotlar, bo‘limlar, to‘rt tildagi barcha matnlar, aloqa, korxona raqamlari, sertifikat, bosh sahifa rasmi va parol. «Namuna» belgili mahsulotlar saytda ogohlantirish bilan chiqadi va qidiruv tizimlariga berilmaydi.
+
+## Kompyuterda ishga tushirish
+
+Node.js 22.13 yoki yangiroq kerak.
+
+```bash
+npm install
+npm run admin -- admin     # login yaratish
+npm run dev                # http://localhost:3000
+npm run css                # ko‘rinish o‘zgarganda public/app.css ni qayta yig‘ish
+```
 
 | Joy | Vazifasi |
 | --- | --- |
-| `content/` | Mahsulotlar va korxona ma’lumotlari |
-| `src/i18n.js` | To‘rt tildagi doimiy matnlar |
-| `src/art.js` | Rasm bo‘lmaganda chiqadigan texnik chizmalar |
-| `src/site.css`, `src/site.js` | Ko‘rinish va brauzer kodi |
-| `build.js` | Sahifalarni yig‘uvchi skript |
+| `src/site.js`, `src/admin.js` | Sayt va panel sahifalari |
+| `src/auth.js`, `src/db.js` | Kirish, sessiya, baza |
+| `src/i18n.js` | Asl matnlar (paneldagi o‘zgarish ustun turadi) |
+| `content/` | Birinchi ishga tushishdagi boshlang‘ich ma’lumot |
 
-Kompyuterda ko‘rish: `npm run dev` (Node 20 yoki yangiroq).
-
-Shriftlar: Onest va Unbounded, SIL Open Font License 1.1.
+Shriftlar: Onest va Unbounded, SIL Open Font License 1.1. Ikonkalar: Tabler Icons, MIT.

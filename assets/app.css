@@ -1,0 +1,40 @@
+@import "tailwindcss" source(none);
+@source "../src/*.js";
+@source "./icons.txt";
+@source "../public/site.js";
+@source "../public/admin.js";
+@plugin "flyonui" { themes: false; }
+@plugin "flyonui/theme" {
+  name: "xurshida"; default: true; color-scheme: light;
+  --color-base-100: #ffffff; --color-base-200: #f4f5fb; --color-base-300: #dcdfee; --color-base-content: #262c4d;
+  --color-primary: #2444c4; --color-primary-content: #ffffff; --color-secondary: #141a45; --color-secondary-content: #ffffff;
+  --color-accent: #d92b3a; --color-accent-content: #ffffff; --color-neutral: #565c7e; --color-neutral-content: #ffffff;
+  --color-info: #1779a6; --color-info-content: #ffffff; --color-success: #19794c; --color-success-content: #ffffff;
+  --color-warning: #a65b05; --color-warning-content: #ffffff; --color-error: #c22433; --color-error-content: #ffffff;
+  --radius-selector: .375rem; --radius-field: .5rem; --radius-box: 1rem; --size-selector: .25rem; --size-field: .25rem; --border: 1px; --depth: 1; --noise: 0;
+}
+@plugin "@iconify/tailwind4";
+@import "../node_modules/flyonui/variants.css";
+@source "../node_modules/flyonui/dist/index.js";
+@font-face{font-family:Onest;src:url(/fonts/onest-cyrillic.woff2);font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(/fonts/onest-latin-ext.woff2);font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB}
+@font-face{font-family:Onest;src:url(/fonts/onest-latin.woff2);font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:Unbounded;src:url(/fonts/unbounded-latin.woff2);font-weight:200 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+@theme { --font-sans: Onest, ui-sans-serif, system-ui, sans-serif; --font-logo: Unbounded, Onest, sans-serif; }
+@layer base {
+  html { scroll-padding-top: 6rem; }
+  body { overflow-x: clip; }
+  h1, h2, h3 { color: var(--color-secondary); font-weight: 650; text-wrap: balance; }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; animation: none !important; } }
+}
+@utility wrap { max-width: 80rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+@utility h-hero { font-size: clamp(2rem, 4.4vw, 3.5rem); line-height: 1.08; letter-spacing: -.025em; }
+@utility h-sec { font-size: clamp(1.6rem, 2.8vw, 2.4rem); line-height: 1.15; letter-spacing: -.02em; }
+@utility sec { padding-block: clamp(3rem, 7vw, 6rem); }
+.flat svg { width: 100%; height: 100%; }
+.flat img { width: 100%; height: 100%; object-fit: cover; }
+.dot { width: 1.05rem; height: 1.05rem; border-radius: 99px; box-shadow: inset 0 0 0 1px #141a4555; display: inline-block; }
+.pick input:checked + .dot { outline: 2px solid var(--color-secondary); outline-offset: 3px; }
+.pick input:focus-visible + .dot { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+.views svg path { transition: fill .25s; }

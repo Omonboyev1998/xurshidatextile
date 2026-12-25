@@ -42,4 +42,5 @@ const cone = () => { let d = ''; for (let i = 0; i < 17; i++) { const y = 56 + i
 const ART = { tee, polo, sweat, hoodie, jogger, body: bodysuit, set, roll, cone };
 const HAS_BACK = new Set(['tee', 'polo', 'sweat', 'hoodie', 'jogger', 'body', 'set']);
 export const art = (type, back = false) => `<svg viewBox="0 0 240 240" aria-hidden="true">${(ART[type] || tee)(back ? 1 : 0)}</svg>`;
+export const KINDS = Object.keys(ART);
 export const hasBack = (type) => HAS_BACK.has(type);
