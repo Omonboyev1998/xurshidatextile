@@ -1,9 +1,9 @@
 import { Router } from 'express';
 import multer from 'multer';
-import sharp from 'sharp';
 import { randomBytes } from 'node:crypto';
 import { unlink } from 'node:fs/promises';
 import { join } from 'node:path';
+import { saveImage } from './images.js';
 import { html, raw, icon } from './html.js';
 import { art, KINDS } from './art.js';
 import { LANGS, T as DEFAULTS } from './i18n.js';
@@ -47,7 +47,7 @@ const mlv = (b, n, max) => Object.fromEntries(LANGS.map((l) => [l, txt(b, `${n}_
 const slug = (s) => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60);
 
 const up = multer({ storage: multer.memoryStorage(), limits: { fileSize: 15 * 2 ** 20, files: 10, fields: 400 } });
-async function store(files) { const names = []; for (const f of files || []) { const n = randomBytes(12).toString('hex') + '.webp'; let im; try { im = sharp(f.buffer, { limitInputPixels: 8e7 }).rotate(); await im.clone().resize(1600, 1600, { fit: 'inside', withoutEnlargement: true }).webp({ quality: 84 }).toFile(join(UPLOADS, n)); await im.clone().resize(640, 640, { fit: 'inside', withoutEnlargement: true }).webp({ quality: 80 }).toFile(join(UPLOADS, 's-' + n)); } catch { throw Object.assign(new Error('Rasm o‘qilmadi. JPG, PNG yoki WebP yuklang.'), { user: true }); } names.push(n); } return names; }
+async function store(files) { const names = []; try { for (const f of files || []) { const n = randomBytes(12).toString('hex') + '.webp'; await saveImage(f.buffer, UPLOADS, n); names.push(n); } } catch (e) { await drop(names); throw e; } return names; }
 const drop = (list) => Promise.allSettled(list.filter(Boolean).flatMap((n) => [n, 's-' + n].map((x) => unlink(join(UPLOADS, x)))));
 
 const r = Router(); export default r;

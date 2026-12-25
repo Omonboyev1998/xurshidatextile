@@ -48,6 +48,10 @@ id "$NAME" &>/dev/null || useradd --system --home-dir "$DATA" --shell /usr/sbin/
 install -d -o "$NAME" -g "$NAME" -m 750 "$DATA"
 if [[ -d $APP/.git ]]; then git -C "$APP" pull --ff-only; else git clone --depth 1 "$REPO" "$APP"; fi
 (cd "$APP" && npm ci --omit=dev --no-audit --no-fund)
+if ! (cd "$APP" && node -e "import('sharp').catch(()=>process.exit(1))"); then
+  echo "sharp bu protsessorda ishlamaydi, o'rniga Ubuntu'ning libvips-tools paketi qo'yiladi"
+  apt-get install -y -q --no-upgrade --no-install-recommends libvips-tools
+fi
 
 say "5/7. Xizmat"
 if [[ -f $ENVF ]]; then PORT=$(sed -n 's/^PORT=//p' "$ENVF"); sed -i "s#^SITE_URL=.*#SITE_URL=https://$DOMAIN#" "$ENVF"
