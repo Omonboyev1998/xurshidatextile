@@ -33,7 +33,7 @@
 @utility h-sec { font-size: clamp(1.6rem, 2.8vw, 2.4rem); line-height: 1.15; letter-spacing: -.02em; }
 @utility sec { padding-block: clamp(3rem, 7vw, 6rem); }
 .flat svg { width: 100%; height: 100%; }
-.flat img { width: 100%; height: 100%; object-fit: cover; }
+.flat img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .dot { width: 1.05rem; height: 1.05rem; border-radius: 99px; box-shadow: inset 0 0 0 1px #141a4555; display: inline-block; }
 .pick input:checked + .dot { outline: 2px solid var(--color-secondary); outline-offset: 3px; }
 .pick input:focus-visible + .dot { outline: 2px solid var(--color-accent); outline-offset: 3px; }

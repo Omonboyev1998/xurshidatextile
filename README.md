@@ -49,6 +49,6 @@ npm run css                # ko‘rinish o‘zgarganda public/app.css ni qayta y
 | `src/site.js`, `src/admin.js` | Sayt va panel sahifalari |
 | `src/auth.js`, `src/db.js` | Kirish, sessiya, baza |
 | `src/i18n.js` | Asl matnlar (paneldagi o‘zgarish ustun turadi) |
-| `content/` | Birinchi ishga tushishdagi boshlang‘ich ma’lumot |
+| `content/` | Boshlang‘ich ma’lumot; `content/import/` dagi mahsulotlar bazaga bir marta qo‘shiladi, mavjudlari o‘zgarmaydi |
 
 Shriftlar: Onest, Unbounded va (hujjatlarda) Liberation Serif, SIL Open Font License 1.1. Ikonkalar: Tabler Icons, MIT.

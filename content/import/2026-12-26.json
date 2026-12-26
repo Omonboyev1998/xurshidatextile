@@ -1,0 +1,409 @@
+{
+ "key": "import-2026-12-26",
+ "categories": [
+  {
+   "id": "fleece",
+   "sort": 2,
+   "visible": true,
+   "drawing": "hoodie",
+   "photo": "",
+   "name": {
+    "en": "Fleece clothing",
+    "ru": "Одежда из флиса",
+    "tr": "Polar giyim",
+    "uz": "Flis kiyimlar"
+   }
+  },
+  {
+   "id": "homewear",
+   "sort": 4,
+   "visible": true,
+   "drawing": "jogger",
+   "photo": "",
+   "name": {
+    "en": "Homewear",
+    "ru": "Домашняя одежда",
+    "tr": "Ev giyimi",
+    "uz": "Uy kiyimlari"
+   }
+  }
+ ],
+ "products": [
+  {
+   "id": "fleece-jacket-model-1",
+   "category": "fleece",
+   "sort": 10,
+   "visible": true,
+   "sample": false,
+   "featured": true,
+   "drawing": "hoodie",
+   "name": {
+    "en": "Hooded fleece jacket, model 1",
+    "ru": "Флисовая куртка с капюшоном, модель 1",
+    "tr": "Kapüşonlu polar ceket, model 1",
+    "uz": "Kapyushonli flis kurtka, 1-model"
+   },
+   "description": {
+    "en": "Full-zip jacket with a hood and two zipped side pockets. Each bag holds one colour.",
+    "ru": "Куртка на молнии с капюшоном и двумя боковыми карманами на молнии. В одном мешке один цвет.",
+    "tr": "Boydan fermuarlı, kapüşonlu, iki yan cebi fermuarlı ceket. Her çuvalda tek renk bulunur.",
+    "uz": "Oldi to‘liq zanjirli, kapyushonli, ikki yon cho‘ntagi ham zanjirli kurtka. Har bir qopda bitta rang bo‘ladi."
+   },
+   "fabric": {
+    "en": "Fleece",
+    "ru": "Флис",
+    "tr": "Polar",
+    "uz": "Flis"
+   },
+   "composition": [],
+   "gsm": null,
+   "yarnCount": "",
+   "sizes": [
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "colours": [
+    {
+     "name": "Red",
+     "hex": "#d3050c"
+    },
+    {
+     "name": "Dark grey",
+     "hex": "#45454f"
+    },
+    {
+     "name": "Beige",
+     "hex": "#e7bf9b"
+    },
+    {
+     "name": "Dark green",
+     "hex": "#0d5c55"
+    },
+    {
+     "name": "Denim blue",
+     "hex": "#4070c0"
+    },
+    {
+     "name": "Dark brown",
+     "hex": "#38211b"
+    },
+    {
+     "name": "Orange",
+     "hex": "#f0672f"
+    },
+    {
+     "name": "Light green",
+     "hex": "#a5d590"
+    },
+    {
+     "name": "Black",
+     "hex": "#101012"
+    },
+    {
+     "name": "Navy",
+     "hex": "#09123a"
+    },
+    {
+     "name": "Light violet",
+     "hex": "#beace6"
+    },
+    {
+     "name": "Purple",
+     "hex": "#2e1762"
+    }
+   ],
+   "colourCount": 12,
+   "hs": "",
+   "unit": "pc",
+   "minOrder": null,
+   "packQty": 48,
+   "packKg": 22,
+   "supply": 7344,
+   "grade": "",
+   "priceUsd": 5,
+   "priceUzs": null,
+   "photos": [
+    "fleece-jacket-model-1-1.jpg"
+   ]
+  },
+  {
+   "id": "fleece-jacket-2-styles",
+   "category": "fleece",
+   "sort": 20,
+   "visible": true,
+   "sample": false,
+   "featured": false,
+   "drawing": "hoodie",
+   "name": {
+    "en": "Hooded fleece jacket, 2 styles",
+    "ru": "Флисовая куртка с капюшоном, 2 модели",
+    "tr": "Kapüşonlu polar ceket, 2 model",
+    "uz": "Kapyushonli flis kurtka, 2 xil model"
+   },
+   "description": {
+    "en": "Full-zip hooded jacket with side pockets, in two styles shown in the photos. Each bag holds one colour.",
+    "ru": "Куртка на молнии с капюшоном и боковыми карманами, две модели на фотографиях. В одном мешке один цвет.",
+    "tr": "Boydan fermuarlı, kapüşonlu ve yan cepli ceket; iki model fotoğraflarda. Her çuvalda tek renk bulunur.",
+    "uz": "Oldi zanjirli, kapyushonli va yon cho‘ntakli kurtka, ikki modeli suratlarda. Har bir qopda bitta rang bo‘ladi."
+   },
+   "fabric": {
+    "en": "Fleece",
+    "ru": "Флис",
+    "tr": "Polar",
+    "uz": "Flis"
+   },
+   "composition": [],
+   "gsm": null,
+   "yarnCount": "",
+   "sizes": [
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "colours": [
+    {
+     "name": "Red",
+     "hex": "#d3050c"
+    },
+    {
+     "name": "Dark grey",
+     "hex": "#45454f"
+    },
+    {
+     "name": "Beige",
+     "hex": "#e7bf9b"
+    },
+    {
+     "name": "Dark green",
+     "hex": "#0d5c55"
+    },
+    {
+     "name": "Denim blue",
+     "hex": "#4070c0"
+    },
+    {
+     "name": "Dark brown",
+     "hex": "#38211b"
+    },
+    {
+     "name": "Orange",
+     "hex": "#f0672f"
+    },
+    {
+     "name": "Light green",
+     "hex": "#a5d590"
+    },
+    {
+     "name": "Black",
+     "hex": "#101012"
+    },
+    {
+     "name": "Navy",
+     "hex": "#09123a"
+    },
+    {
+     "name": "Light violet",
+     "hex": "#beace6"
+    },
+    {
+     "name": "Purple",
+     "hex": "#2e1762"
+    }
+   ],
+   "colourCount": 12,
+   "hs": "",
+   "unit": "pc",
+   "minOrder": null,
+   "packQty": 48,
+   "packKg": 22,
+   "supply": 12192,
+   "grade": "",
+   "priceUsd": 5,
+   "priceUzs": null,
+   "photos": [
+    "fleece-jacket-2-styles-1.jpg",
+    "fleece-jacket-2-styles-2.jpg"
+   ]
+  },
+  {
+   "id": "euro-fleece-vest",
+   "category": "fleece",
+   "sort": 30,
+   "visible": true,
+   "sample": false,
+   "featured": false,
+   "drawing": "sweat",
+   "name": {
+    "en": "Euro fleece vest",
+    "ru": "Жилет из еврофлиса",
+    "tr": "Euro polar yelek",
+    "uz": "Yevro flis jilet"
+   },
+   "description": {
+    "en": "Full-zip vest with a stand-up collar and side pockets.",
+    "ru": "Жилет на молнии с воротником-стойкой и боковыми карманами.",
+    "tr": "Boydan fermuarlı, dik yakalı ve yan cepli yelek.",
+    "uz": "Oldi zanjirli, tik yoqali va yon cho‘ntakli jilet."
+   },
+   "fabric": {
+    "en": "Euro fleece",
+    "ru": "Еврофлис",
+    "tr": "Euro polar",
+    "uz": "Yevro flis"
+   },
+   "composition": [],
+   "gsm": null,
+   "yarnCount": "",
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56"
+   ],
+   "colours": [
+    {
+     "name": "Purple",
+     "hex": "#6d34b0"
+    }
+   ],
+   "colourCount": 10,
+   "hs": "",
+   "unit": "pc",
+   "minOrder": null,
+   "packQty": 60,
+   "packKg": 25,
+   "supply": 8460,
+   "grade": "",
+   "priceUsd": 4.2,
+   "priceUzs": null,
+   "photos": [
+    "euro-fleece-vest-1.jpg"
+   ]
+  },
+  {
+   "id": "flannel-robe",
+   "category": "homewear",
+   "sort": 40,
+   "visible": true,
+   "sample": false,
+   "featured": false,
+   "drawing": "tee",
+   "name": {
+    "en": "Flannel button-front robe",
+    "ru": "Фланелевый халат на пуговицах",
+    "tr": "Düğmeli pazen sabahlık",
+    "uz": "Tugmali flanel xalat"
+   },
+   "description": {
+    "en": "Printed cotton robe with a collar and long sleeves. Each bag holds mixed colours.",
+    "ru": "Халат из набивной хлопковой фланели с воротником и длинными рукавами. В одном мешке разные цвета.",
+    "tr": "Yakalı, uzun kollu, baskılı pamuklu sabahlık. Her çuvalda karışık renkler bulunur.",
+    "uz": "Yoqali, uzun yengli, gulli paxta xalat. Bir qopda turli ranglar bo‘ladi."
+   },
+   "fabric": {
+    "en": "Flannel",
+    "ru": "Фланель",
+    "tr": "Pazen",
+    "uz": "Flanel"
+   },
+   "composition": [
+    {
+     "fibre": "cotton",
+     "percent": 100
+    }
+   ],
+   "gsm": null,
+   "yarnCount": "",
+   "sizes": [
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60",
+    "62",
+    "64",
+    "66"
+   ],
+   "colours": [],
+   "colourCount": 14,
+   "hs": "",
+   "unit": "pc",
+   "minOrder": null,
+   "packQty": 100,
+   "packKg": 39.5,
+   "supply": 9300,
+   "grade": "",
+   "priceUsd": 3.7,
+   "priceUzs": null,
+   "photos": [
+    "flannel-robe-1.jpg"
+   ]
+  },
+  {
+   "id": "womens-joggers",
+   "category": "homewear",
+   "sort": 50,
+   "visible": true,
+   "sample": false,
+   "featured": false,
+   "drawing": "jogger",
+   "name": {
+    "en": "Women’s printed joggers",
+    "ru": "Женское трико с принтом",
+    "tr": "Baskılı kadın eşofman altı",
+    "uz": "Ayollar trikosi, rasmli"
+   },
+   "description": {
+    "en": "Joggers with a drawstring waist, pockets and ribbed cuffs. Each pack holds 3 prints.",
+    "ru": "Трико с поясом на шнурке, карманами и манжетами. В одной упаковке 3 расцветки.",
+    "tr": "Beli bağcıklı, cepli ve ribana paçalı eşofman altı. Her pakette 3 desen bulunur.",
+    "uz": "Beli bog‘ichli, cho‘ntakli va manjetli triko. Bir qadoqda 3 xil gul bo‘ladi."
+   },
+   "fabric": {},
+   "composition": [
+    {
+     "fibre": "cotton",
+     "percent": 74
+    },
+    {
+     "fibre": "polyester",
+     "percent": 26
+    }
+   ],
+   "gsm": null,
+   "yarnCount": "",
+   "sizes": [
+    "48",
+    "50",
+    "52",
+    "54",
+    "56"
+   ],
+   "colours": [],
+   "colourCount": 3,
+   "hs": "6104",
+   "unit": "pc",
+   "minOrder": null,
+   "packQty": 100,
+   "packKg": 30,
+   "supply": 6100,
+   "grade": "",
+   "priceUsd": 2.4,
+   "priceUzs": null,
+   "photos": [
+    "womens-joggers-1.jpg"
+   ]
+  }
+ ]
+}

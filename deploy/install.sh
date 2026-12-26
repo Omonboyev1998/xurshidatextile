@@ -82,7 +82,7 @@ set -euo pipefail
 export PATH=$NODE_DIR/bin:\$PATH; cd $APP
 case "\${1:-}" in
   admin) set -a; . $ENVF; set +a; exec runuser -u $NAME -- $NODE_DIR/bin/node --disable-warning=ExperimentalWarning scripts/admin.js "\${2:-}";;
-  update) systemctl start $NAME-backup; git pull --ff-only; npm ci --omit=dev --no-audit --no-fund; systemctl restart $NAME; sleep 2; curl -fsS http://127.0.0.1:$PORT/healthz && echo ' - yangilandi';;
+  update) systemctl start $NAME-backup; git pull --ff-only; npm ci --omit=dev --no-audit --no-fund; systemctl restart $NAME; for _ in {1..30}; do curl -fsS http://127.0.0.1:$PORT/healthz 2>/dev/null && { echo ' - yangilandi'; exit 0; }; sleep 1; done; echo 'Sayt javob bermadi:'; journalctl -u $NAME -n 30 --no-pager; exit 1;;
   backup) systemctl start $NAME-backup; journalctl -u $NAME-backup -n 2 --no-pager -o cat;;
   logs) journalctl -u $NAME -n 100 --no-pager;;
   restart) systemctl restart $NAME;;

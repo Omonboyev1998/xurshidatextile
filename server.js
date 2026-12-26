@@ -6,6 +6,8 @@ const { UPLOADS, db } = await import('./src/db.js');
 const { default: site, notFound } = await import('./src/site.js');
 const { default: admin } = await import('./src/admin.js');
 
+const { runImports } = await import('./src/import.js');
+
 const app = express();
 app.disable('x-powered-by'); app.set('trust proxy', 'loopback'); app.set('query parser', 'simple');
 app.use((req, res, next) => { res.set({ 'Content-Security-Policy': "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'", 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'strict-origin-when-cross-origin' }); next(); });
@@ -19,4 +21,5 @@ app.use(site);
 app.use(notFound);
 app.use((err, req, res, next) => { const s = err.status >= 400 && err.status < 500 ? err.status : 500; if (s === 500) console.error(err); if (res.headersSent) return next(err); res.status(s).type('text').send(s === 500 ? 'Server error' : 'Bad request'); });
 const port = +process.env.PORT || 3000, srv = app.listen(port, process.env.HOST || '127.0.0.1', (e) => { if (e) { console.error(e.message); process.exit(1); } console.log(`Sayt ishlayapti: http://localhost:${port}`); });
+runImports().catch((e) => console.error('Import:', e.message));
 for (const s of ['SIGTERM', 'SIGINT']) process.on(s, () => { srv.close(() => { db.close(); process.exit(0); }); setTimeout(() => process.exit(0), 5000).unref(); });
